@@ -30,7 +30,7 @@ Every number on the product page names the file it came from.
 - Colour contrast does not meet WCAG AA: 10 of 32 text pairs in the report are below 4.5:1, including every urgency tag in dark mode and the dark-mode eyebrow at 1.60:1; no skip link; no screen reader was run
 - Not used by any organization: the one real inventory run is San Francisco's published list (floor b1); relevance is measured only on 48 synthetic labelled rows that were used to write the name rules, and proof/real-software-list.log (2026-11-08) predates those rules
 - No PyPI release, no GitHub release and no installer; running it needs uv; the source repository is private
-- Docs drift at 44d7928: README still says "Only verified, relevant, actionable" and "97 passed, 4 skipped on 2026-10-30", its layout omits watch, SECURITY.md says nothing about the optional NVD call, and watch emails still say "PatchOwner"
+- Docs drift at 44d7928: README still used the old tagline (since replaced) and "97 passed, 4 skipped on 2026-10-30", its layout omits watch, SECURITY.md says nothing about the optional NVD call, and watch emails still say "PatchOwner"
 - Most proof/ logs (77 of 87) were recorded at 34e7d97, not at 44d7928; five change-records stay at older commits pending the owner (WO-09 items 14 and 16), and proof/python-egress-strace.log (2026-11-08) does not cover --nvd or watch
 - Browser runs use Playwright's engines and phone profiles: Safari itself, Edge, a real phone and a screen reader speaking were not run
 - No import into a real ticket or issue tool was run, and no one-page sheet was printed on paper or read by an owner
